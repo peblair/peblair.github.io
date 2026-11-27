@@ -1,0 +1,4 @@
+title: Philip Blair
+description: Notes and writing.
+# Deployed by .github/workflows/pages.yml (Settings → Pages → Source: GitHub Actions).
+permalink: /:year/:month/:day/:title/

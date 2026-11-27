@@ -1,0 +1,50 @@
+:root {
+  --paper: #f7f4ee;
+  --ink: #2b2620;
+  --muted: #7a6e5f;
+  --accent: #a4472a;
+  --rule: #e4ded3;
+  --code-bg: #eeeae2;
+  --mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #1d1b18;
+    --ink: #e8dfcf;
+    --muted: #a09381;
+    --accent: #e08a62;
+    --rule: #3a332a;
+    --code-bg: #282521;
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); }
+body {
+  margin: 0 auto;
+  max-width: 46rem;
+  padding: 3rem 1.25rem;
+  font: 1.2rem/1.65 Spectral, Georgia, serif;
+}
+a { color: var(--accent); text-underline-offset: 0.15em; text-decoration-thickness: 1px; }
+a:hover { text-decoration-thickness: 2px; }
+
+header.site { margin-bottom: 3rem; display: flex; justify-content: space-between; align-items: baseline; }
+header.site a { font-family: var(--mono); font-size: 0.95rem; font-weight: 500; color: var(--ink); text-decoration: none; letter-spacing: 0.02em; }
+footer.site { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+
+h1, h2, h3 { font-weight: 600; line-height: 1.25; }
+h1 { font-size: 2.1rem; margin: 0 0 0.25rem; }
+time { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); }
+article > time { display: block; margin-bottom: 2rem; }
+
+.lede { font-style: italic; color: var(--muted); }
+.posts { list-style: none; padding: 0; }
+.posts li { display: flex; gap: 1.25rem; align-items: baseline; padding: 0.4rem 0; }
+.posts time { flex-shrink: 0; }
+
+blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 2px solid var(--accent); color: var(--muted); font-style: italic; }
+code, pre { font-family: var(--mono); font-size: 0.85em; }
+:not(pre) > code { background: var(--code-bg); padding: 0.1em 0.3em; border-radius: 3px; }
+pre { background: var(--code-bg); padding: 1rem; border-radius: 4px; overflow-x: auto; line-height: 1.5; }
+hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
+img { max-width: 100%; height: auto; }
