@@ -5,6 +5,11 @@
   --accent: #a4472a;
   --rule: #e4ded3;
   --code-bg: #eeeae2;
+  --hl-kw: #9a3f22;
+  --hl-str: #5f6b2a;
+  --hl-fn: #2f5d73;
+  --hl-num: #8a5a12;
+  --hl-com: #948a7c;
   --mono: "IBM Plex Mono", ui-monospace, monospace;
 }
 @media (prefers-color-scheme: dark) {
@@ -15,6 +20,11 @@
     --accent: #e08a62;
     --rule: #3a332a;
     --code-bg: #282521;
+    --hl-kw: #e08a62;
+    --hl-str: #b5c07a;
+    --hl-fn: #86b4c9;
+    --hl-num: #d9a95b;
+    --hl-com: #847a6d;
   }
 }
 * { box-sizing: border-box; }
@@ -48,3 +58,12 @@ code, pre { font-family: var(--mono); font-size: 0.85em; }
 pre { background: var(--code-bg); padding: 1rem; border-radius: 4px; overflow-x: auto; line-height: 1.5; }
 hr { border: 0; border-top: 1px solid var(--rule); margin: 2.5rem 0; }
 img { max-width: 100%; height: auto; }
+
+/* Syntax highlighting: Rouge token classes, grouped by prefix (k=keyword, s=string, c=comment, m=number). */
+.highlight [class^="k"] { color: var(--hl-kw); }
+.highlight [class^="s"] { color: var(--hl-str); }
+.highlight [class^="m"] { color: var(--hl-num); }
+.highlight .nf, .highlight .nc, .highlight .nb, .highlight .fm { color: var(--hl-fn); }
+.highlight .nd, .highlight .na { color: var(--hl-num); }
+.highlight [class^="c"] { color: var(--hl-com); font-style: italic; }
+.highlight .err { color: inherit; }

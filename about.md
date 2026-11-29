@@ -5,6 +5,6 @@ permalink: /about/
 ---
 # About
 
-A few sentences about who you are, what you work on, and what you write about here.
+I am an AI builder and researcher, seeking to connect cultures through language technology and improve software reliability through better tooling.
 
-Find me on [GitHub](https://github.com/).
+Find me on [LinkedIn](https://linkedin.com/in/blairphilip), [Semantic Scholar](https://www.semanticscholar.org/author/Philip-Blair/40382525), and [GitHub](https://github.com/peblair).
